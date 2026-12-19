@@ -95,20 +95,7 @@ Both versions are included in this collection where available.
 
 This repository contains a collection of different Microsoft Spy++ releases gathered from Visual Studio installation packages.
 
-Each release is organized into its own directory using the version reported by `spyxx.exe`.
-
-Directory naming convention:
-
-`Microsoft Spy++ v<version>`
-
-For example:
-
-```text
-Microsoft Spy++ v16.0.28519.51
-Microsoft Spy++ v16.0.28522.59
-Microsoft Spy++ v17.0.31805
-Microsoft Spy++ v17.0.35102.94
-```
+Each release is identified by the version reported by spyxx.exe. 
 
 The collection aims to preserve distinct Spy++ versions across different Visual Studio releases, making it easier to compare, examine, and access historical builds.
 
