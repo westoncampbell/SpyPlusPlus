@@ -105,6 +105,18 @@ The collection makes it easier to access, compare, and examine different generat
 
 The following is an inventory of the files included in each version's ZIP archive.
 
+### Microsoft Spy++ v1.00.3172
+
+- `SPYXX.EXE`
+- `SPYXX.HLP`
+- `SPYXXEXT.DLL`
+- `SPYXXHK.DLL`
+- `SPYXXVK.DLL`
+- `SYSTEM.SPE`
+- `TASK.SPE`
+- `WINDOW.SPE`
+
+
 #### Microsoft Spy++ v2.00
 
 - `MFC30.DLL`
@@ -437,15 +449,3 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxx_amd64.exe`
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
-
-### Microsoft Spy++ v1.00.3172
-
-- `SPYXX.EXE`
-- `SPYXX.HLP`
-- `SPYXXEXT.DLL`
-- `SPYXXHK.DLL`
-- `SPYXXVK.DLL`
-- `SYSTEM.SPE`
-- `TASK.SPE`
-- `WINDOW.SPE`
-
