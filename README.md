@@ -21,6 +21,8 @@ Depending on the release, an archive may include:
 
 The contents are preserved as collected and may vary between versions. Not every release includes the same set of files.
 
+**Compatibility Note:** Older versions of Spy++ may not run correctly on modern versions of Windows. Compatibility depends on the release, Windows version, and required supporting components.
+
 ## What Does Spy++ Do?
 
 Spy++ provides several tools for inspecting and monitoring Windows applications.
