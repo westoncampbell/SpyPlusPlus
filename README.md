@@ -4,6 +4,12 @@
 
 Spy++ is primarily intended for developers who need to investigate how Windows applications interact with the operating system, troubleshoot window behavior, or understand the underlying Win32 interface.
 
+## Downloads
+
+[**View Spy++ Downloads →**](https://github.com/westoncampbell/SpyPlusPlus/releases)
+
+All available versions can be found on the Releases page.
+
 ## What Does Spy++ Do?
 
 Spy++ provides several tools for inspecting and monitoring Windows applications.
