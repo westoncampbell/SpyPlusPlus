@@ -105,7 +105,7 @@ The collection makes it easier to access, compare, and examine different generat
 
 The following is an inventory of the files included in each version's ZIP archive.
 
-### Microsoft Spy++ v1.00.3172
+#### Microsoft Spy++ v1.00.3172
 
 - `SPYXX.EXE`
 - `SPYXX.HLP`
@@ -116,36 +116,35 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `TASK.SPE`
 - `WINDOW.SPE`
 
-
-### Microsoft Spy++ v2.00
+#### Microsoft Spy++ v2.00
 
 - `MFC30.DLL`
 - `SPYHK20.DLL`
 - `SPYXX.EXE`
 - `SPYXX.HLP`
 
-### Microsoft Spy++ v4.00.5277
+#### Microsoft Spy++ v4.00.5277
 
 - `SPYHK40.DLL`
 - `SPYXX.CNT`
 - `SPYXX.EXE`
 - `SPYXX.HLP`
 
-### Microsoft Spy++ v5.00.7022
+#### Microsoft Spy++ v5.00.7022
 
 - `SPYHK50.DLL`
 - `SPYXX.CNT`
 - `SPYXX.EXE`
 - `SPYXX.HLP`
 
-### Microsoft Spy++ v6.00.8168
+#### Microsoft Spy++ v6.00.8168
 
 - `spyhk55.dll`
 - `spyxx.cnt`
 - `spyxx.exe`
 - `spyxx.hlp`
 
-### Microsoft Spy++ v7.00.9466
+#### Microsoft Spy++ v7.00.9466
 
 - `mfc70u.dll`
 - `msvci70.dll`
@@ -155,7 +154,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxx.exe`
 - `spyxxhk.dll`
 
-### Microsoft Spy++ v7.10.3077
+#### Microsoft Spy++ v7.10.3077
 
 - `mfc71u.dll`
 - `MSVCP71.DLL`
@@ -164,13 +163,13 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxx.exe`
 - `spyxxhk.dll`
 
-### Microsoft Spy++ v8.00.50727
+#### Microsoft Spy++ v8.00.50727
 
 - `spyxx.chm`
 - `spyxx.exe`
 - `spyxxhk.dll`
 
-### Microsoft Spy++ v9.00.21022
+#### Microsoft Spy++ v9.00.21022
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -182,13 +181,13 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk_amd64.dll`
 - `spyxxhk_ia64.dll`
 
-### Microsoft Spy++ v10.00.30319
+#### Microsoft Spy++ v10.00.30319
 
 - `spyxx.chm`
 - `spyxx.exe`
 - `spyxxhk.dll`
 
-### Microsoft Spy++ v11.00.50727
+#### Microsoft Spy++ v11.00.50727
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -197,7 +196,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v12.00.21005
+#### Microsoft Spy++ v12.00.21005
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -207,7 +206,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxui.dll`
 - `spyxxui_amd64.dll`
 
-### Microsoft Spy++ v14.00.25420
+#### Microsoft Spy++ v14.00.25420
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -216,7 +215,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v15.00.27729
+#### Microsoft Spy++ v15.00.27729
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -225,7 +224,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v16.00.28519
+#### Microsoft Spy++ v16.00.28519
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -234,7 +233,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v16.00.28810
+#### Microsoft Spy++ v16.00.28810
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -243,7 +242,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v16.00.29428
+#### Microsoft Spy++ v16.00.29428
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -252,7 +251,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v16.00.29714
+#### Microsoft Spy++ v16.00.29714
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -261,7 +260,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v16.00.30309
+#### Microsoft Spy++ v16.00.30309
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -270,7 +269,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v16.00.30509
+#### Microsoft Spy++ v16.00.30509
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -279,7 +278,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v16.00.31004
+#### Microsoft Spy++ v16.00.31004
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -288,7 +287,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v16.00.31205
+#### Microsoft Spy++ v16.00.31205
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -297,7 +296,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.31805
+#### Microsoft Spy++ v17.00.31805
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -306,7 +305,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.32112
+#### Microsoft Spy++ v17.00.32112
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -315,7 +314,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.32408
+#### Microsoft Spy++ v17.00.32408
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -324,7 +323,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.32708
+#### Microsoft Spy++ v17.00.32708
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -333,7 +332,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.33006
+#### Microsoft Spy++ v17.00.33006
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -342,7 +341,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.33312
+#### Microsoft Spy++ v17.00.33312
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -351,7 +350,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.33605
+#### Microsoft Spy++ v17.00.33605
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -360,7 +359,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.33905
+#### Microsoft Spy++ v17.00.33905
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -369,7 +368,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.34205
+#### Microsoft Spy++ v17.00.34205
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -378,7 +377,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.34511
+#### Microsoft Spy++ v17.00.34511
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -387,7 +386,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.34804
+#### Microsoft Spy++ v17.00.34804
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -396,7 +395,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.35102
+#### Microsoft Spy++ v17.00.35102
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -405,7 +404,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.35410
+#### Microsoft Spy++ v17.00.35410
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -414,7 +413,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.35716
+#### Microsoft Spy++ v17.00.35716
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -423,7 +422,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v17.00.36015
+#### Microsoft Spy++ v17.00.36015
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -432,7 +431,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v18.00.11101
+#### Microsoft Spy++ v18.00.11101
 
 - `spyxx.chm`
 - `spyxx.exe`
@@ -441,7 +440,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `spyxxhk.dll`
 - `spyxxhk_amd64.dll`
 
-### Microsoft Spy++ v18.00.12501
+#### Microsoft Spy++ v18.00.12501
 
 - `spyxx.chm`
 - `spyxx.exe`
