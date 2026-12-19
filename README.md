@@ -1,18 +1,97 @@
-## Microsoft Spy++
+# Microsoft Spy++
 
-Spy++ is a Win32-based utility that gives you a graphical view of the system’s processes, threads, windows, and window messages.
+**Microsoft Spy++** is a Windows diagnostic and debugging utility included with Microsoft Visual Studio. It provides a graphical interface for examining Windows processes, threads, windows, controls, and the messages exchanged between them.
 
-Spy++ lets you perform the following tasks:
+Spy++ is primarily intended for developers who need to investigate how Windows applications interact with the operating system, troubleshoot window behavior, or understand the underlying Win32 interface.
 
- - Display a graphical tree of relationships among system objects. These include processes, threads, and windows.
+## What Does Spy++ Do?
 
- - Search for specified windows, threads, processes, or messages.
+Spy++ provides several tools for inspecting and monitoring Windows applications.
 
- - View the properties of selected windows, threads, processes, or messages.
+### Windows View
 
- - Select a window, thread, process, or message directly in the view.
+Displays a hierarchical tree of windows and controls currently present in the Windows desktop environment.
 
- - Use the Finder Tool to select a window by mouse pointer positioning.
+You can examine information such as:
+- Window handles (HWND)
+- Window class names
+- Window titles
+- Parent and child window relationships
+- Window properties and styles
 
- - Set message options by using complex message log selection parameters.
-    
+### Processes View
+
+Displays a hierarchical listing of running processes, allowing you to examine individual processes and their associated threads and windows.
+
+### Threads View
+
+Displays the threads associated with running applications, including their thread IDs and relationships to processes.
+
+### Messages View
+
+One of Spy++'s most useful features is its ability to monitor Windows messages.
+
+Windows applications communicate with the operating system and other windows through messages. Spy++ can capture and display these messages, including their parameters and return values.
+
+This can help developers:
+- Investigate application behavior.
+- Monitor mouse and keyboard messages.
+- Troubleshoot window interactions.
+- Understand how Windows controls communicate.
+- Debug applications that use the Win32 API.
+
+### Window Finder
+
+The Finder Tool allows you to select a window directly by pointing at it with your mouse. Spy++ can then display information about the selected window or monitor its messages.
+
+## 32-bit and 64-bit Versions
+
+Microsoft provides two versions of Spy++:
+
+| Executable | Purpose |
+|---|---|
+| `spyxx.exe` | Monitors windows belonging to 32-bit processes. |
+| `spyxx_amd64.exe` | Monitors windows belonging to 64-bit processes. |
+
+On 64-bit Windows, the appropriate executable should be used depending on the architecture of the application being inspected.
+
+Both versions are included in this collection where available.
+
+## Version Collection
+
+This repository contains a collection of different Microsoft Spy++ releases gathered from Visual Studio installation packages.
+
+Each release is organized into its own directory using the version reported by `spyxx.exe`.
+
+Directory naming convention:
+
+`Microsoft Spy++ v<version>`
+
+For example:
+
+```text
+Microsoft Spy++ v16.0.28519.51
+Microsoft Spy++ v16.0.28522.59
+Microsoft Spy++ v17.0.31805
+Microsoft Spy++ v17.0.35102.94
+```
+
+The collection aims to preserve distinct Spy++ versions across different Visual Studio releases, making it easier to compare, examine, and access historical builds.
+
+## Important Notes
+
+- Spy++ is a Microsoft-developed utility distributed as part of Visual Studio.
+- This is an independent version collection and is not an official Microsoft project.
+- Microsoft retains all rights to its software and trademarks.
+- Refer to Microsoft's licensing terms for applicable usage and redistribution conditions.
+
+## Official Documentation
+
+- [Introducing Spy++](https://learn.microsoft.com/en-us/visualstudio/debugger/introducing-spy-increment)
+- [Using Spy++](https://learn.microsoft.com/en-us/visualstudio/debugger/using-spy-increment)
+- [Spy++ Reference](https://learn.microsoft.com/en-us/visualstudio/debugger/spy-increment-reference)
+- [Start Spy++](https://learn.microsoft.com/en-us/visualstudio/debugger/how-to-start-spy-increment)
+
+---
+
+**Microsoft Spy++ — Windows Application Inspection and Debugging Tool**
