@@ -117,7 +117,7 @@ The following is an inventory of the files included in each version's ZIP archiv
 - `WINDOW.SPE`
 
 
-#### Microsoft Spy++ v2.00
+### Microsoft Spy++ v2.00
 
 - `MFC30.DLL`
 - `SPYHK20.DLL`
