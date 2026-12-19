@@ -101,8 +101,6 @@ The collection makes it easier to access, compare, and examine different generat
 - [Spy++ Reference](https://learn.microsoft.com/en-us/visualstudio/debugger/spy-increment-reference)
 - [Start Spy++](https://learn.microsoft.com/en-us/visualstudio/debugger/how-to-start-spy-increment)
 
----
-
 ## File Contents
 
 The following is an inventory of the files included in each version's ZIP archive.
