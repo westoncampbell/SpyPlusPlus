@@ -38,6 +38,7 @@ Spy++ is primarily intended for developers who need to investigate how Windows a
 - [Microsoft Spy++ 12.0.21005.1](https://github.com/westoncampbell/SpyPlusPlus/releases/download/12.0.21005.1/Microsoft.Spy++.v12.0.21005.1.zip)
 - [Microsoft Spy++ 11.0.50727.1](https://github.com/westoncampbell/SpyPlusPlus/releases/download/11.0.50727.1/Microsoft.Spy%2B%2B.v11.0.50727.1.zip)
 - [Microsoft Spy++ 10.0.30319.1](https://github.com/westoncampbell/SpyPlusPlus/releases/download/10.0.30319.1/Microsoft.Spy%2B%2B.v10.0.30319.1.zip)
+- [Microsoft Spy++ 9.0.21022.8](https://github.com/westoncampbell/SpyPlusPlus/releases/download/9.0.21022.8/Microsoft.Spy++.v9.0.21022.8.zip)
 - [Microsoft Spy++ 8.0.50727.42](https://github.com/westoncampbell/SpyPlusPlus/releases/download/8.0.50727.42/Microsoft.Spy%2B%2B.v8.0.50727.42.zip)
 - [Microsoft Spy++ 7.10.3077](https://github.com/westoncampbell/SpyPlusPlus/releases/download/7.10.3077/Microsoft.Spy%2B%2B.v7.10.3077.zip)
 
